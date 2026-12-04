@@ -295,6 +295,7 @@ technology = { #National Sovereignty
 	}
 	
 	allowed_idea_groups	= 5
+	furnace = yes
 }
 
 technology = { #Cathedral
@@ -341,7 +342,7 @@ technology = { #Land Clearance
 	
 	#Land Clearance
 	production_efficiency 	=	0.02
-	furnace = yes
+	
 }
 
 technology = { #The Constitution

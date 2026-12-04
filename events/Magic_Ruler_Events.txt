@@ -736,6 +736,10 @@ country_event = { #Evil Ruler Removed Through Peace Deal (Witch-King, Lich, Vamp
 			hidden_effect = {
 				country_event = { id = anbennar_setup.8 days = 1 }
 			}
+			ban_necromancy = yes
+			clr_country_flag = army_of_the_dead_project
+			clr_country_flag = necromancy_advancement
+			set_variable = { which = army_of_the_dead_level value = 0}
 		}
 
 		#Lich Stuff
