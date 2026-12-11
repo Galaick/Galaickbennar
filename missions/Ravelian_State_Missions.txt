@@ -117,7 +117,7 @@ col_1_post_D2 = {
 
 		effect = {
 			custom_tooltip = ravstate_enable_precursor_studies
-			898 = { add_ruinborn_minority_size_effect = yes } 
+			216 = { add_ruinborn_minority_size_effect = yes } 
 		}
 	}
 }
@@ -535,7 +535,7 @@ col_2_post_D4 = {
 		} 
 
 		trigger = {
-		898 = {development = 70}
+		216 = {development = 70}
 		calc_true_if = {
 			all_province = { 
 				owner = {
@@ -548,7 +548,7 @@ col_2_post_D4 = {
 		adm_power = 500
 		dip_power = 500
 		mil_power = 500
-		898 = {
+		216 = {
 			has_great_project = {
 				type = ravioli_bastion
 				tier = 3
@@ -557,7 +557,7 @@ col_2_post_D4 = {
 		}
 
 		effect = {
-			898 = {
+			216 = {
 				add_kobold_minority_size_effect = yes
 				add_goblin_minority_size_effect = yes
 				change_trade_goods = precursor_relics
@@ -616,12 +616,12 @@ col_3_start = {
 	Z97_take_aranthil = {
 		icon = mission_conquer_50_development
 		position = 1
-		provinces_to_highlight = { province_id = 898}
+		provinces_to_highlight = { province_id = 216}
 
 		trigger = {
 			or = { 
-				898 = {has_cardinal = yes}
-				898 = { owner = {
+				216 = {has_cardinal = yes}
+				216 = { owner = {
 					or = {
 						tag = Z97
 						has_opinion = { who = Z97 value = 100}
@@ -632,18 +632,18 @@ col_3_start = {
 		}
 
 		effect = {
-			898 = {
+			216 = {
 				add_core = Z97
 				set_province_flag = ravioli_bastion
 			}
 			if = {
 				limit = {
-					not = { owns = 898 } 
-					898 = {
+					not = { owns = 216 } 
+					216 = {
 						owner = { NOT = { has_country_flag = no_aranthil_for_ravstate } }
 					}
 				}
-				898 = {
+				216 = {
 					owner = {
 						country_event = {
 							id = ravstate.6
@@ -799,7 +799,7 @@ col_3_post_D3 = {
 		provinces_to_highlight = {  } 
 
 		trigger = {
-		898 = {	development = 50}
+		216 = {	development = 50}
 			treasury = 5000
 			adm_power = 400
 			dip_power = 400
@@ -818,7 +818,7 @@ col_3_post_D3 = {
 			add_dip_power = -400
 			add_dwarven_minority_size_effect = yes
 			add_halfling_minority_size_effect = yes
-			898 = {set_province_flag = upgrade_botgf}
+			216 = {set_province_flag = upgrade_botgf}
 			custom_tooltip = upgrade_botgf_tt
 		}
 	}
@@ -892,12 +892,12 @@ col_3_post_D4 = {
 		provinces_to_highlight = {  } 
 
 		trigger = {
-		898 = {development = 55}
+		216 = {development = 55}
 			treasury = 5000
 			adm_power = 250
 			dip_power = 250
 			mil_power = 250
-			898 = { has_great_project = {type = ravioli_bastion	tier = 2}}
+			216 = { has_great_project = {type = ravioli_bastion	tier = 2}}
 			calc_true_if = {
 				europe = {
 					type = all 
@@ -910,7 +910,7 @@ col_3_post_D4 = {
 		} 
 
 		effect = {
-			898 = {set_province_flag = upgrade_botgf}
+			216 = {set_province_flag = upgrade_botgf}
 			custom_tooltip = upgrade_botgf_tt
 		} 
 	}
@@ -922,7 +922,7 @@ col_3_post_D4 = {
 		provinces_to_highlight = {  } 
 
 		trigger = {
-			898 = { has_great_project = {type = ravioli_bastion tier = 3}}
+			216 = { has_great_project = {type = ravioli_bastion tier = 3}}
 			mil_power = 200
 			years_of_income = 1 
 			num_of_estate_privileges = {
@@ -953,7 +953,7 @@ col_4_start = {
 		provinces_to_highlight = {  } 
 
 		trigger = {
-			898 = {
+			216 = {
 				religion = ravelian
 				development = 45
 				not = {has_construction = any}
@@ -977,8 +977,8 @@ col_4_start = {
 		}
 
 		effect = {
-			set_capital = 898
-			898 = { set_province_flag = ravioli_bastion 
+			set_capital = 216
+			216 = { set_province_flag = ravioli_bastion 
 					set_province_flag = upgrade_botgf}
 			hidden_effect = {	#Not sure why this roundabout method is needed- it also doesn't work?
 				random_owned_province = { 
@@ -1079,7 +1079,7 @@ col_4_post_D4 = {
 		provinces_to_highlight = {  } 
 
 		trigger = {
-			898 = {development = 60}
+			216 = {development = 60}
 			treasury = 5000
 			adm_power = 250
 			dip_power = 250
